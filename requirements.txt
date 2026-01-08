@@ -1,0 +1,7 @@
+qrcode
+pillow
+opencv-python
+pyzbar
+pandas
+openpyxl
+
